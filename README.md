@@ -67,6 +67,6 @@
 
 <!-- posts:start -->
 - [배포 후 오래된 JS 청크가 SPA 리라이트를 만나 Replay 화면 로딩에 실패하다](https://sw0512.github.io/blog/cac4b19d3336/) <sub>2026.12.16</sub>
-- [학습 패턴을 적중률 대신 서로 다른 뉴스에서 반복된 판단으로 계산하다](https://sw0512.github.io/blog/d1527d21b6d1/) <sub>2026.12.16</sub>
 - [추천·예약 통합의 Clock 충돌과 0원 상품 누락을 해결하다](https://sw0512.github.io/blog/c4a4722855b0/) <sub>2026.12.16</sub>
+- [배포 PR의 브랜치 충돌을 이력 동기화로 해결하다](https://sw0512.github.io/blog/c82f304a1636/) <sub>2026.12.16</sub>
 <!-- posts:end -->
