@@ -1,0 +1,33 @@
+name: 최근 글 갱신
+
+on:
+  # 블로그가 매일 새벽 3시(KST)에 배포된 뒤, 새벽 4시 23분(KST)에 실행
+  schedule:
+    - cron: '23 19 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/update-posts.mjs
+      - .github/workflows/update-posts.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-posts
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/update-posts.mjs
+      - name: 바뀌었으면 커밋
+        run: |
+          git diff --quiet -- README.md && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m '최근 글 갱신' -- README.md
+          git push
