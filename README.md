@@ -66,7 +66,7 @@
 ### 최근 글
 
 <!-- posts:start -->
-- [배포 후 오래된 JS 청크가 SPA 리라이트를 만나 Replay 화면 로딩에 실패하다](https://sw0512.github.io/blog/cac4b19d3336/) <sub>2026.12.16</sub>
-- [추천·예약 통합의 Clock 충돌과 0원 상품 누락을 해결하다](https://sw0512.github.io/blog/c4a4722855b0/) <sub>2026.12.16</sub>
-- [배포 PR의 브랜치 충돌을 이력 동기화로 해결하다](https://sw0512.github.io/blog/c82f304a1636/) <sub>2026.12.16</sub>
+- [배포 직후 열려 있던 탭에서만 화면이 깨진다 — SPA 리라이트가 404를 200으로 바꾼다](https://sw0512.github.io/blog/cac4b19d3336/) <sub>2026.12.16</sub>
+- [파트를 합치면 서버가 못 뜬다 — Clock 빈 두 개와 서로 다른 0원 기준](https://sw0512.github.io/blog/c4a4722855b0/) <sub>2026.12.16</sub>
+- [배포 PR에서 20개 파일이 충돌한다 — squash 병합이 지운 공통 조상 되살리기](https://sw0512.github.io/blog/c82f304a1636/) <sub>2026.12.16</sub>
 <!-- posts:end -->
