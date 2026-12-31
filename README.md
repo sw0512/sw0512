@@ -66,7 +66,7 @@
 ### 최근 글
 
 <!-- posts:start -->
-- [배포 직후 열려 있던 탭에서만 화면이 깨진다 — SPA 리라이트가 404를 200으로 바꾼다](https://sw0512.github.io/blog/cac4b19d3336/) <sub>2026.12.16</sub>
-- [파트를 합치면 서버가 못 뜬다 — Clock 빈 두 개와 서로 다른 0원 기준](https://sw0512.github.io/blog/c4a4722855b0/) <sub>2026.12.16</sub>
-- [배포 PR에서 20개 파일이 충돌한다 — squash 병합이 지운 공통 조상 되살리기](https://sw0512.github.io/blog/c82f304a1636/) <sub>2026.12.16</sub>
+- [Flutter 입력칸 글자 수를 DB와 같은 코드 포인트로 세기](https://sw0512.github.io/blog/cd2958d68247/) <sub>2026.12.30</sub>
+- [Flutter 연락처 입력칸에 하이픈을 자동으로 넣을 때 커서 자리 지키기](https://sw0512.github.io/blog/fab0fda2714f/) <sub>2026.12.29</sub>
+- [Flutter에서 키보드가 내려간 직후 하단 버튼이 튀는 문제 해결](https://sw0512.github.io/blog/ff9eb7b81c68/) <sub>2026.12.27</sub>
 <!-- posts:end -->
